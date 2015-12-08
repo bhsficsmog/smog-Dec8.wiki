@@ -4,5 +4,7 @@ This repository is a place for teachers to post files and links that will link t
 
 If there are any important issues(such as resources that needs VPN to be downloaded, but you don't have one, and you request me to upload that to Baidu Cloud), please contact me via email at michaelmao99@126.com, or you can add my wechat with the wechat name "michaelmao99". 
 
+Students, please do not mess up with this repository. All damages caused will eventually be translated into a decrease of study efficiency of the whole school. Thus, I sincerely hope that you will keep this environment clean and healthy. 
+
 Michael Mao
 毛逸聪
